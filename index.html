@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 Changes Made by RBI in the Past 1 Year Impacting Treasury Functions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B2A4A;
+    --navy-deep:#071B30;
+    --paper:#ECEEEA;
+    --paper-card:#F8F8F5;
+    --ink:#1C2733;
+    --ink-soft:#54606D;
+    --ink-faint:#8A93A0;
+    --gold:#93691F;
+    --gold-bright:#D7A94B;
+    --line:#D7D2C2;
+    --line-soft:#E2DFD3;
+    --liq:#2F6E52;
+    --inv:#33557E;
+    --mm:#3B6E91;
+    --der:#6B4A7A;
+    --fx:#1E7A72;
+    --cap:#9A3324;
+    --reg:#93691F;
+    --shadow: 0 1px 2px rgba(11,42,74,0.06), 0 8px 24px -12px rgba(11,42,74,0.18);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', -apple-system, sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  h1,h2,h3,h4{font-family:'Newsreader', Georgia, serif; margin:0; color:var(--navy);}
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  img{max-width:100%;}
+
+  /* ============ MASTHEAD ============ */
+  .masthead{
+    background:
+      radial-gradient(1100px 420px at 12% -10%, rgba(215,169,75,0.10), transparent 60%),
+      linear-gradient(180deg, var(--navy-deep) 0%, var(--navy) 100%);
+    color:#EDEEEA;
+    padding:0 0 0 0;
+    border-bottom:6px solid var(--gold-bright);
+  }
+  .masthead-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:44px 32px 30px;
+  }
+  .byline-row{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:.02em;
+    color:#93A3B8;
+    padding-bottom:14px;
+    line-height:1.7;
+  }
+  .byline-row .byline-label{
+    color:#6E8098;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:10px;
+    margin-right:10px;
+  }
+  .byline-row b{color:#E4E7E2; font-weight:600;}
+  .eyebrow-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#B9C4D3;
+    padding-top:16px;
+    padding-bottom:22px;
+    border-top:1px solid rgba(237,238,234,0.12);
+    border-bottom:1px solid rgba(237,238,234,0.16);
+  }
+  .eyebrow-row .seal{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    color:#D7A94B;
+  }
+  .eyebrow-row .seal svg{width:16px;height:16px;flex:none;}
+
+  .masthead h1{
+    color:#F5F1E6;
+    font-size:clamp(32px, 5.4vw, 54px);
+    font-weight:600;
+    letter-spacing:-0.01em;
+    line-height:1.14;
+    margin:24px 0 14px;
+  }
+  .masthead h1 em{
+    font-style:italic;
+    color:var(--gold-bright);
+  }
+  .masthead .dek{
+    font-size:17px;
+    color:#C9D2DE;
+    max-width:660px;
+    font-weight:400;
+    margin-bottom:30px;
+  }
+  .masthead .dek b{color:#F0EAD8; font-weight:600;}
+
+  .ticker{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    max-width:640px;
+    border-top:1px solid rgba(237,238,234,0.18);
+    margin-top:4px;
+  }
+  .ticker-item{
+    padding:18px 20px 20px 0;
+    border-right:1px solid rgba(237,238,234,0.14);
+  }
+  .ticker-item:last-child{border-right:none; padding-right:0;}
+  .ticker-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:26px;
+    font-weight:600;
+    color:var(--gold-bright);
+    display:block;
+    line-height:1;
+  }
+  .ticker-label{
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:#9FADC0;
+    margin-top:7px;
+    display:block;
+  }
+
+  /* ============ TIMELINE (signature element) ============ */
+  .timeline-wrap{
+    background:linear-gradient(180deg, var(--navy) 0%, #0E3358 100%);
+    padding:8px 0 46px;
+  }
+  .timeline-head{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+    color:#D7A94B;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:26px;
+  }
+  .timeline-track{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+    display:flex;
+    position:relative;
+  }
+  .timeline-track::before{
+    content:"";
+    position:absolute;
+    left:32px; right:32px; top:52px;
+    height:1px;
+    background:linear-gradient(90deg, transparent, rgba(215,169,75,0.55) 4%, rgba(215,169,75,0.55) 96%, transparent);
+  }
+  .tl-stop{
+    flex:1 1 0;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration:none;
+    position:relative;
+    padding-top:2px;
+  }
+  .tl-stop .tl-date{
+    order:1;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    color:#AEBBCC;
+    white-space:nowrap;
+    margin-bottom:10px;
+    letter-spacing:.02em;
+  }
+  .tl-stop .tl-dot{
+    order:2;
+    width:11px;height:11px;
+    border-radius:50%;
+    border:2px solid #D7A94B;
+    background:var(--navy-deep);
+    z-index:2;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .tl-stop .tl-tag{
+    order:3;
+    margin-top:12px;
+    font-size:10.5px;
+    line-height:1.3;
+    text-align:center;
+    color:#8FA0B8;
+    max-width:108px;
+    font-weight:500;
+  }
+  .tl-stop:nth-child(even){padding-top:0;}
+  .tl-stop:nth-child(even) .tl-date{order:3; margin-bottom:0; margin-top:10px;}
+  .tl-stop:nth-child(even) .tl-tag{order:1; margin-top:0; margin-bottom:12px;}
+  .tl-stop:hover .tl-dot{background:#D7A94B; transform:scale(1.25);}
+  .tl-stop:hover .tl-tag{color:#F0EAD8;}
+
+  /* ============ FILTER BAR ============ */
+  .filterbar{
+    position:sticky; top:0; z-index:40;
+    background:rgba(236,238,234,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .filterbar-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:14px 32px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .filterbar-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-faint);
+    margin-right:4px;
+  }
+  .pill{
+    font-family:'IBM Plex Sans', sans-serif;
+    font-size:13px;
+    font-weight:500;
+    padding:7px 14px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--ink-soft);
+    cursor:pointer;
+    transition:all .15s ease;
+    white-space:nowrap;
+  }
+  .pill:hover{border-color:var(--navy); color:var(--navy);}
+  .pill.active{background:var(--navy); border-color:var(--navy); color:#fff;}
+  .pill .dot{display:inline-block; width:7px;height:7px;border-radius:50%; margin-right:6px; position:relative; top:-1px;}
+
+  /* ============ SHARED LAYOUT ============ */
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+
+  /* ============ INTRO ============ */
+  .intro{padding:52px 0 12px;}
+  .summary-panel{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-top:3px solid var(--navy);
+    padding:24px 28px;
+    margin-bottom:38px;
+  }
+  .summary-panel .cap{margin-bottom:10px;}
+  .summary-panel p{
+    margin:0;
+    font-size:15.5px;
+    line-height:1.7;
+    color:var(--ink);
+    max-width:920px;
+  }
+  .intro-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:56px;
+    align-items:start;
+  }
+  .intro h2{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:16px;
+    line-height:1.25;
+  }
+  .intro p{color:var(--ink-soft); font-size:15.5px; margin:0 0 14px;}
+  .intro .cap{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:14px;
+    display:block;
+  }
+  .method-box{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-left:3px solid var(--gold);
+    padding:22px 24px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+  }
+  .method-box h4{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--navy);
+    margin-bottom:10px;
+    font-weight:600;
+  }
+  .method-box p{margin:0 0 10px;}
+  .method-box p:last-child{margin-bottom:0;}
+
+  /* ============ IMPACT MATRIX ============ */
+  .matrix-section{padding:44px 0 8px;}
+  .matrix-section h3{font-size:13px;}
+  .section-kicker{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:block;
+    margin-bottom:8px;
+  }
+  .section-title{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:22px;
+  }
+  .matrix-scroll{overflow-x:auto; border:1px solid var(--line); background:var(--paper-card);}
+  table.matrix{
+    border-collapse:collapse;
+    width:100%;
+    min-width:820px;
+    font-size:13px;
+  }
+  table.matrix th, table.matrix td{
+    border-bottom:1px solid var(--line-soft);
+    border-right:1px solid var(--line-soft);
+    padding:10px 12px;
+    text-align:left;
+  }
+  table.matrix th:last-child, table.matrix td:last-child{border-right:none;}
+  table.matrix thead th{
+    background:var(--navy);
+    color:#EDEEEA;
+    font-family:'IBM Plex Mono', monospace;
+    font-weight:500;
+    font-size:10.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    text-align:center;
+    padding:12px 8px;
+  }
+  table.matrix thead th:first-child{text-align:left; padding-left:14px;}
+  table.matrix tbody th{
+    font-weight:500;
+    color:var(--navy);
+    font-size:12.5px;
+    white-space:nowrap;
+    font-family:'IBM Plex Sans';
+  }
+  table.matrix tbody td{text-align:center; color:var(--line);}
+  table.matrix tbody tr:hover{background:#F0F0EA;}
+  .m-primary{color:var(--navy) !important; font-size:15px;}
+  .m-secondary{color:#9AA5B2 !important; font-size:13px;}
+  .matrix-legend{
+    display:flex; gap:22px; margin-top:12px; font-size:12px; color:var(--ink-faint); flex-wrap:wrap;
+  }
+  .matrix-legend span{display:inline-flex; align-items:center; gap:6px;}
+
+  /* ============ CARDS ============ */
+  .cards{padding:54px 0 20px;}
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    margin-bottom:26px;
+    display:grid;
+    grid-template-columns:96px 1fr;
+    box-shadow:var(--shadow);
+    scroll-margin-top:80px;
+  }
+  .card-rail{
+    background:var(--navy);
+    color:#EDEEEA;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding:26px 0;
+    position:relative;
+  }
+  .card-rail .card-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:30px;
+    font-weight:600;
+    color:var(--gold-bright);
+    line-height:1;
+  }
+  .card-rail .card-num-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:9px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#8FA0B8;
+    margin-top:6px;
+  }
+  .card-rail .weight{
+    margin-top:auto;
+    padding-top:20px;
+    text-align:center;
+    font-size:9px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:#8FA0B8;
+  }
+  .card-rail .weight .dots{display:block; font-size:13px; letter-spacing:2px; color:var(--gold-bright); margin-top:5px;}
+  .card-body{padding:28px 32px 30px;}
+  .card-tags{display:flex; align-items:center; gap:10px; margin-bottom:14px; flex-wrap:wrap;}
+  .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    font-weight:600;
+    padding:5px 10px;
+    border-radius:3px;
+    color:#fff;
+  }
+  .card-title{font-size:23px; font-weight:600; line-height:1.28; margin-bottom:16px; max-width:820px;}
+  .card-meta{
+    display:flex; flex-wrap:wrap; gap:22px;
+    padding:14px 16px;
+    background:var(--paper);
+    border:1px solid var(--line-soft);
+    margin-bottom:22px;
+  }
+  .meta-item{display:flex; flex-direction:column; gap:3px;}
+  .meta-label{font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint); font-family:'IBM Plex Mono', monospace;}
+  .meta-value{font-size:12.5px; color:var(--navy); font-weight:500;}
+  .card-section{margin-bottom:18px;}
+  .card-section h4{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:8px;
+    font-weight:600;
+  }
+  .card-section p{margin:0; color:var(--ink); font-size:14.5px; line-height:1.62;}
+  .card-section.example{
+    background:#F1F0E6;
+    border-left:3px solid var(--gold);
+    padding:14px 18px;
+  }
+  .card-section.impact{
+    background:#EEF2F0;
+    border-left:3px solid var(--liq);
+    padding:14px 18px;
+  }
+  .card-section.impact h4{color:var(--liq);}
+  .card-link{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:8px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.03em;
+    color:var(--navy);
+    text-decoration:none;
+    border:1px solid var(--navy);
+    padding:9px 16px;
+    transition:all .15s ease;
+  }
+  .card-link:hover{background:var(--navy); color:#fff;}
+
+  /* tag colors */
+  .c-liq{background:var(--liq);} .card[data-cat="liq"] .card-rail{border-top:4px solid var(--liq);}
+  .c-inv{background:var(--inv);} .card[data-cat="inv"] .card-rail{border-top:4px solid var(--inv);}
+  .c-mm{background:var(--mm);}   .card[data-cat="mm"] .card-rail{border-top:4px solid var(--mm);}
+  .c-der{background:var(--der);} .card[data-cat="der"] .card-rail{border-top:4px solid var(--der);}
+  .c-fx{background:var(--fx);}   .card[data-cat="fx"] .card-rail{border-top:4px solid var(--fx);}
+  .c-cap{background:var(--cap);} .card[data-cat="cap"] .card-rail{border-top:4px solid var(--cap);}
+  .c-reg{background:var(--reg);} .card[data-cat="reg"] .card-rail{border-top:4px solid var(--reg);}
+
+  .card.is-hidden{display:none;}
+
+  /* ============ FOOTER ============ */
+  footer{
+    background:var(--navy-deep);
+    color:#B9C4D3;
+    margin-top:40px;
+    padding:48px 0 36px;
+  }
+  footer .wrap{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:44px;}
+  footer h4{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--gold-bright);
+    margin-bottom:14px;
+    font-weight:600;
+  }
+  footer p, footer li{font-size:13px; line-height:1.7; color:#A7B3C4; margin:0 0 10px;}
+  footer ul{margin:0; padding:0; list-style:none;}
+  footer a{color:#D7E0EC; text-decoration:none; border-bottom:1px dotted rgba(215,224,236,0.4);}
+  footer a:hover{color:#fff;}
+  .foot-bottom{
+    max-width:1180px; margin:34px auto 0; padding:22px 32px 0;
+    border-top:1px solid rgba(237,238,234,0.14);
+    font-size:11.5px; color:#7C8AA0;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 860px){
+    .masthead-inner{padding:32px 20px 24px;}
+    .ticker{grid-template-columns:1fr; max-width:none;}
+    .ticker-item{border-right:none; border-bottom:1px solid rgba(237,238,234,0.14); padding:14px 0;}
+    .ticker-item:last-child{border-bottom:none;}
+    .wrap{padding:0 20px;}
+    .intro-grid{grid-template-columns:1fr; gap:26px;}
+    .timeline-track{flex-wrap:wrap; row-gap:34px;}
+    .timeline-track::before{display:none;}
+    .tl-stop{flex:1 1 30%;}
+    .card{grid-template-columns:1fr;}
+    .card-rail{flex-direction:row; justify-content:space-between; padding:14px 20px;}
+    .card-rail .weight{padding-top:0;}
+    .card-body{padding:22px 20px 26px;}
+    .card-meta{gap:14px;}
+    footer .wrap{grid-template-columns:1fr; gap:28px;}
+  }
+  @media (max-width:520px){
+    .tl-stop{flex:1 1 45%;}
+  }
+
+  /* ============ RATE TICKER ============ */
+  .rate-ticker{
+    background:#050C16;
+    border-bottom:1px solid rgba(215,169,75,0.25);
+    display:flex;
+    align-items:stretch;
+    overflow:hidden;
+    font-family:'IBM Plex Mono', monospace;
+  }
+  .rate-ticker-label{
+    flex:none;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    background:#0B1622;
+    color:#D7A94B;
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:.09em;
+    text-decoration:none;
+    border-right:1px solid rgba(215,169,75,0.25);
+    white-space:nowrap;
+  }
+  .rate-ticker-label:hover{color:#F0D089;}
+  .pulse-dot{
+    width:6px;height:6px;border-radius:50%;
+    background:#5FBF8F;
+    flex:none;
+    animation:rt-pulse 2s infinite;
+  }
+  @keyframes rt-pulse{
+    0%{box-shadow:0 0 0 0 rgba(95,191,143,0.55);}
+    70%{box-shadow:0 0 0 6px rgba(95,191,143,0);}
+    100%{box-shadow:0 0 0 0 rgba(95,191,143,0);}
+  }
+  .rate-ticker-track{
+    flex:1;
+    overflow:hidden;
+    display:flex;
+  }
+  .rate-ticker-content{
+    display:flex;
+    flex-shrink:0;
+    align-items:center;
+    animation:rt-scroll 34s linear infinite;
+  }
+  .rate-ticker-track:hover .rate-ticker-content{animation-play-state:paused;}
+  @keyframes rt-scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-100%);}
+  }
+  .rt-item{
+    display:inline-flex;
+    align-items:baseline;
+    gap:7px;
+    padding:10px 22px;
+    font-size:11.5px;
+    white-space:nowrap;
+    border-right:1px solid rgba(255,255,255,0.08);
+  }
+  .rt-item .rt-label{color:#7C8AA0; letter-spacing:.05em;}
+  .rt-item .rt-value{color:#7FD4A0; font-weight:600; font-size:13px;}
+  .rt-item.rt-ceiling .rt-value{color:#E3A968;}
+  .rt-item.rt-policy .rt-value{color:#D7A94B; font-size:14px;}
+  .rt-item.rt-meta .rt-value{color:#8FA0B8; font-weight:500; font-size:11.5px;}
+  @media (max-width:640px){
+    .rate-ticker-label{padding:9px 10px; font-size:9px;}
+    .rate-ticker-label span.label-text{display:none;}
+    .rt-item{padding:9px 16px; font-size:10.5px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rate-ticker-content{animation:none;}
+    .rate-ticker-track{overflow-x:auto;}
+  }
+  @media print{ .rate-ticker{display:none;} }
+
+  /* ============ PRINT ============ */
+  @media print{
+    .filterbar, .timeline-wrap{display:none;}
+    .masthead{background:var(--navy) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    .card{break-inside:avoid; box-shadow:none;}
+    a[href]:after{content:" (" attr(href) ")"; font-size:9px;}
+  }
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible{outline:2px solid var(--gold-bright); outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<!-- ============ RATE TICKER ============ -->
+<div class="rate-ticker">
+  <a class="rate-ticker-label" href="https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx" target="_blank" rel="noopener">
+    <span class="pulse-dot"></span><span class="label-text">LAF CORRIDOR &amp; RESERVE RATIOS</span>
+  </a>
+  <div class="rate-ticker-track" role="marquee" aria-label="Current RBI Liquidity Adjustment Facility rates and reserve ratios">
+    <div class="rate-ticker-content">
+      <span class="rt-item rt-policy"><span class="rt-label">REPO RATE</span><span class="rt-value">5.25%</span></span>
+      <span class="rt-item"><span class="rt-label">SDF · FLOOR</span><span class="rt-value">5.00%</span></span>
+      <span class="rt-item rt-ceiling"><span class="rt-label">MSF · CEILING</span><span class="rt-value">5.50%</span></span>
+      <span class="rt-item rt-ceiling"><span class="rt-label">BANK RATE</span><span class="rt-value">5.50%</span></span>
+      <span class="rt-item"><span class="rt-label">REVERSE REPO</span><span class="rt-value">3.35%</span></span>
+      <span class="rt-item"><span class="rt-label">CRR</span><span class="rt-value">3.00%</span></span>
+      <span class="rt-item"><span class="rt-label">SLR</span><span class="rt-value">18.00%</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">STANCE</span><span class="rt-value">NEUTRAL</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">AS OF</span><span class="rt-value">05 AUG 2026 MPC</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">NEXT REVIEW</span><span class="rt-value">05–07 OCT 2026</span></span>
+    </div>
+    <div class="rate-ticker-content" aria-hidden="true">
+      <span class="rt-item rt-policy"><span class="rt-label">REPO RATE</span><span class="rt-value">5.25%</span></span>
+      <span class="rt-item"><span class="rt-label">SDF · FLOOR</span><span class="rt-value">5.00%</span></span>
+      <span class="rt-item rt-ceiling"><span class="rt-label">MSF · CEILING</span><span class="rt-value">5.50%</span></span>
+      <span class="rt-item rt-ceiling"><span class="rt-label">BANK RATE</span><span class="rt-value">5.50%</span></span>
+      <span class="rt-item"><span class="rt-label">REVERSE REPO</span><span class="rt-value">3.35%</span></span>
+      <span class="rt-item"><span class="rt-label">CRR</span><span class="rt-value">3.00%</span></span>
+      <span class="rt-item"><span class="rt-label">SLR</span><span class="rt-value">18.00%</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">STANCE</span><span class="rt-value">NEUTRAL</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">AS OF</span><span class="rt-value">05 AUG 2026 MPC</span></span>
+      <span class="rt-item rt-meta"><span class="rt-label">NEXT REVIEW</span><span class="rt-value">05–07 OCT 2026</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MASTHEAD ============ -->
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="byline-row"><span class="byline-label">Prepared by</span><b>Saurya Ajay Singh</b> (7108) &nbsp;·&nbsp; <b>Vanshika Mangal</b> (7103) &nbsp;·&nbsp; <b>Piyush Prabhat</b> (7054) &nbsp;·&nbsp; <b>SS Charan Namineni</b> (7091) &nbsp;·&nbsp; <b>Roli Singh</b> (7068)</div>
+    <div class="eyebrow-row">
+      <span>Regulatory Intelligence Briefing · Prepared for Academic Submission</span>
+      <span class="seal">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9.25" stroke="currentColor" stroke-width="1.4"/><path d="M12 6.5L13.4 10.2L17.3 10.5L14.3 13L15.3 16.8L12 14.6L8.7 16.8L9.7 13L6.7 10.5L10.6 10.2L12 6.5Z" fill="currentColor"/></svg>
+        Source: RBI.ORG.IN
+      </span>
+    </div>
+    <h1>10 Changes Made by RBI<br>in the <em>Past 1 Year</em></h1>
+    <p class="dek">Which have had a meaningful impact on <b>Treasury Functions in India</b> — spanning liquidity, investment portfolio, money markets, derivatives, government securities and capital regulation. Every entry links back to its official RBI source.</p>
+
+    <div class="ticker">
+      <div class="ticker-item">
+        <span class="ticker-num">10</span>
+        <span class="ticker-label">Directions tracked</span>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-num">Apr&nbsp;25–Jun&nbsp;26</span>
+        <span class="ticker-label">Regulatory window covered</span>
+      </div>
+      <div class="ticker-item">
+        <span class="ticker-num">7</span>
+        <span class="ticker-label">Treasury domains affected</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline-wrap">
+    <div class="timeline-head">↳ Regulatory timeline — click any point to jump to the filing</div>
+    <div class="timeline-track" id="timelineTrack">
+      <!-- JS-independent static timeline (10 stops) -->
+      <a href="#card-1" class="tl-stop"><span class="tl-date">21 Apr 2025</span><span class="tl-dot" style="border-color:#4C8F6F"></span><span class="tl-tag">LCR haircut &amp; run-off revision</span></a>
+      <a href="#card-2" class="tl-stop"><span class="tl-date">06 Jun 2025</span><span class="tl-dot" style="border-color:#4C8F6F"></span><span class="tl-tag">CRR cut &amp; repo rate easing</span></a>
+      <a href="#card-3" class="tl-stop"><span class="tl-date">29 Jul 2025</span><span class="tl-dot" style="border-color:#5C7CA6"></span><span class="tl-tag">AIF investment caps</span></a>
+      <a href="#card-4" class="tl-stop"><span class="tl-date">11 Nov 2025</span><span class="tl-dot" style="border-color:#5C93B5"></span><span class="tl-tag">Repo Directions, 2025</span></a>
+      <a href="#card-5" class="tl-stop"><span class="tl-date">28 Nov 2025</span><span class="tl-dot" style="border-color:#C99A44"></span><span class="tl-tag">Regulatory consolidation exercise</span></a>
+      <a href="#card-6" class="tl-stop"><span class="tl-date">28 Nov 2025</span><span class="tl-dot" style="border-color:#5C7CA6"></span><span class="tl-tag">Investment Portfolio Directions</span></a>
+      <a href="#card-7" class="tl-stop"><span class="tl-date">08 Dec 2025</span><span class="tl-dot" style="border-color:#8C6C9B"></span><span class="tl-tag">Interest Rate Derivatives MD</span></a>
+      <a href="#card-8" class="tl-stop"><span class="tl-date">27 Apr 2026</span><span class="tl-dot" style="border-color:#C05A44"></span><span class="tl-tag">Expected Credit Loss framework</span></a>
+      <a href="#card-9" class="tl-stop"><span class="tl-date">27 Apr 2026</span><span class="tl-dot" style="border-color:#C05A44"></span><span class="tl-tag">Basel III credit-risk capital</span></a>
+      <a href="#card-10" class="tl-stop"><span class="tl-date">05 Jun 2026</span><span class="tl-dot" style="border-color:#3D9C90"></span><span class="tl-tag">FPI G-Sec liberalisation</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ FILTER BAR ============ -->
+<nav class="filterbar">
+  <div class="filterbar-inner" id="filterBar">
+    <span class="filterbar-label">Filter by desk:</span>
+    <button class="pill active" data-filter="all">All 10</button>
+    <button class="pill" data-filter="liq"><span class="dot" style="background:#2F6E52"></span>Liquidity &amp; ALM</button>
+    <button class="pill" data-filter="inv"><span class="dot" style="background:#33557E"></span>Investment Portfolio</button>
+    <button class="pill" data-filter="mm"><span class="dot" style="background:#3B6E91"></span>Money Markets</button>
+    <button class="pill" data-filter="der"><span class="dot" style="background:#6B4A7A"></span>Derivatives &amp; Rates</button>
+    <button class="pill" data-filter="fx"><span class="dot" style="background:#1E7A72"></span>Govt Securities &amp; FX</button>
+    <button class="pill" data-filter="cap"><span class="dot" style="background:#9A3324"></span>Capital &amp; Provisioning</button>
+    <button class="pill" data-filter="reg"><span class="dot" style="background:#93691F"></span>Regulatory Architecture</button>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro">
+    <div class="summary-panel">
+      <span class="cap">Brief summary</span>
+      <p>Between April 2025 and June 2026, RBI introduced ten major regulatory changes that directly reshape how Treasury desks in Indian banks operate — from how much liquid cash they must hold, to what securities they can trade and hold in their books, to how much capital an exposure consumes. This dashboard explains each change in plain language, illustrates it with a worked numerical example, and maps it to the specific Treasury function it affects — liquidity, investment portfolio, money markets, derivatives, government securities/FX, or capital &amp; provisioning — with a direct link back to the official RBI source for every entry.</p>
+    </div>
+    <div class="intro-grid">
+      <div>
+        <span class="cap">Why these ten</span>
+        <h2>The RBI didn't just tweak rates this year — it rewrote the rulebook Treasury operates inside.</h2>
+        <p>Between April 2025 and June 2026, the Reserve Bank of India ran its most consequential regulatory stretch in years: a full liquidity-standards rewrite, the largest circular consolidation in its history, a brand-new investment-classification rulebook, three rate/CRR cuts, a new repo and derivatives architecture, and the final shift to Expected-Credit-Loss provisioning and Basel III credit-risk capital — both landing on the same day.</p>
+        <p>Each of the ten entries below was selected because it changes something a Treasury desk actually does day-to-day: how much HQLA to hold, what can sit in the HTM book, how CRR/SLR funds are managed, what collateral moves in repo, how IRS trades are booked, how much capital an exposure consumes, or how far foreign investors can move India's yield curve.</p>
+      </div>
+      <div class="method-box">
+        <h4>Sources &amp; Methodology</h4>
+        <p>Every fact, figure and date below is drawn directly from Reserve Bank of India primary sources — Notifications, Master Directions and Press Releases published on <b>rbi.org.in</b> — cross-checked against the circular text itself where available.</p>
+        <p>Links marked <span class="mono" style="color:var(--navy)">"View official circular ↗"</span> go to the exact RBI document. Where RBI's site does not expose a stable direct permalink for a specific sub-direction, the link instead opens the corresponding official RBI index (Master Directions / Notifications / A.P. (DIR Series) Circulars) where that document is filed — never a third-party source.</p>
+        <p>The scrolling rate strip at the top of the page reflects the Liquidity Adjustment Facility corridor (Repo, SDF, MSF, Bank Rate, Reverse Repo) and reserve ratios (CRR, SLR) as set by the MPC's 05 August 2026 review — the latest available at the time of writing. It is a static snapshot, not a live feed; RBI's next scheduled review is 05–07 October 2026.</p>
+        <p>Compiled 21 August 2026. For academic use; not investment, legal or regulatory advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPACT MATRIX ============ -->
+  <section class="matrix-section">
+    <span class="section-kicker">Cross-reference</span>
+    <h3 class="section-title">Treasury Impact Matrix</h3>
+    <div class="matrix-scroll">
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th style="text-align:left;">Direction</th>
+            <th>Liquidity<br>&amp; ALM</th>
+            <th>Investment<br>Portfolio</th>
+            <th>Money<br>Markets</th>
+            <th>Derivatives<br>&amp; Rates</th>
+            <th>Govt Sec.<br>&amp; FX</th>
+            <th>Capital &amp;<br>Provisioning</th>
+            <th>Regulatory<br>Architecture</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th>01 · LCR Framework Revision</th><td class="m-primary">●</td><td></td><td></td><td></td><td></td><td class="m-secondary">●</td><td></td></tr>
+          <tr><th>02 · CRR Cut &amp; Repo Rate Easing</th><td class="m-primary">●</td><td class="m-secondary">●</td><td class="m-secondary">●</td><td></td><td></td><td></td><td></td></tr>
+          <tr><th>03 · AIF Investment Directions</th><td></td><td class="m-primary">●</td><td></td><td></td><td></td><td class="m-secondary">●</td><td></td></tr>
+          <tr><th>04 · Repo Transactions Directions</th><td class="m-secondary">●</td><td></td><td class="m-primary">●</td><td></td><td class="m-secondary">●</td><td></td><td></td></tr>
+          <tr><th>05 · Regulatory Mega-Consolidation</th><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-primary">●</td></tr>
+          <tr><th>06 · Investment Portfolio Directions</th><td class="m-secondary">●</td><td class="m-primary">●</td><td></td><td></td><td class="m-secondary">●</td><td class="m-secondary">●</td><td></td></tr>
+          <tr><th>07 · Rupee Interest Rate Derivatives MD</th><td></td><td class="m-secondary">●</td><td class="m-secondary">●</td><td class="m-primary">●</td><td></td><td></td><td></td></tr>
+          <tr><th>08 · Expected Credit Loss Framework</th><td></td><td class="m-secondary">●</td><td></td><td></td><td></td><td class="m-primary">●</td><td></td></tr>
+          <tr><th>09 · Basel III Credit-Risk Capital (SA)</th><td></td><td class="m-secondary">●</td><td></td><td></td><td></td><td class="m-primary">●</td><td></td></tr>
+          <tr><th>10 · FPI G-Sec Liberalisation</th><td></td><td class="m-secondary">●</td><td class="m-secondary">●</td><td></td><td class="m-primary">●</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="matrix-legend">
+      <span><span class="mono" style="color:var(--navy); font-size:15px;">●</span> Primary impact area</span>
+      <span><span class="mono" style="color:#9AA5B2; font-size:13px;">●</span> Secondary / downstream impact</span>
+    </div>
+  </section>
+
+  <!-- ============ CARDS ============ -->
+  <section class="cards" id="cardsSection">
+
+    <!-- CARD 1 -->
+    <article class="card" id="card-1" data-cat="liq">
+      <div class="card-rail">
+        <span class="card-num">01</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●●</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-liq">Liquidity &amp; ALM</span>
+        </div>
+        <h3 class="card-title">Basel III LCR Framework — HQLA Haircuts &amp; Digital-Deposit Run-Off Rates Revised</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/2025-26/27 · DOR.LRG.REC.18/03.10.001/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">21 Apr 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">01 Apr 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">All Commercial Banks (ex-PBs, RRBs, LABs)</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI finalised its Liquidity Coverage Ratio (LCR) overhaul after softening an earlier draft (July 2024). Retail and small-business deposits enabled for internet/mobile banking (IMB) — UPI, net-banking, app transfers — now carry an <b>extra 2.5 percentage-point run-off factor</b>: "stable" IMB deposits move from a 5% to a 7.5% assumed 30-day stress outflow, and "less stable" IMB deposits from 10% to 12.5%. In the other direction, Level-1 HQLA government securities must now be valued after applying LAF/MSF-style haircuts, and — a genuine relief — deposits from trusts, AOPs, partnerships and LLPs are reclassified out of the punitive "Other Legal Entity" bucket (100% run-off) into "non-financial corporate" treatment (40% run-off).</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A bank with ₹10,000 crore of stable, app-enabled retail deposits must now assume ₹750 crore could leave within 30 days under stress, versus ₹500 crore before — a ₹250 crore gap it must pre-fund with additional HQLA. Meanwhile, a ₹500 crore balance from an educational trust or partnership firm, which used to attract a brutal 100% run-off, now needs HQLA cover for only 40% of that value — freeing roughly ₹300 crore of assumed outflow for that single relationship.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>This directly rewrites the daily LCR computation sitting at the heart of the liquidity/ALM desk. Treasury must resize its HQLA buffer to cover the new, higher assumed outflow on digitally active deposits — effectively a penalty on the "stickiness" assumption banks previously enjoyed on UPI-linked balances — while the OLE reclassification gives welcome relief on the wholesale-funding side. RBI estimates the combined package lifts industry-aggregate LCR by roughly <b>6 percentage points</b>, but every treasury must individually rebuild its run-off model, re-test HQLA sufficiency and refresh ALCO reporting before 1 April 2026.</p>
+        </div>
+        <a class="card-link" href="https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12836" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 2 -->
+    <article class="card" id="card-2" data-cat="liq">
+      <div class="card-rail">
+        <span class="card-num">02</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●●</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-liq">Liquidity &amp; ALM</span>
+          <span class="tag c-mm">Money Markets</span>
+        </div>
+        <h3 class="card-title">CRR Cut of 100 bps &amp; the FY26 Repo-Rate Easing Cycle</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/2025-26/46 · DoR.RET.REC.23/12.01.001/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Announced</span><span class="meta-value mono">06 Jun 2025 (MPC)</span></div>
+          <div class="meta-item"><span class="meta-label">CRR fully phased</span><span class="meta-value mono">29 Nov 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">All Banks</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>Across four consecutive reviews the MPC cut the repo rate by a cumulative <b>125 bps</b> — from 6.50% in January 2025 to 5.50% by June 2025, then a further 25 bps to 5.25% in December 2025, where it has held through mid-2026. Alongside the June 2025 cut, RBI separately announced a <b>100 bps cut to the Cash Reserve Ratio</b>, from 4% to 3% of Net Demand and Time Liabilities, staggered across four 25 bps tranches between September and November 2025 — while shifting its policy stance from "accommodative" to "neutral."</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A bank with ₹5 lakh crore of NDTL that parked 4% (₹20,000 crore) as zero-interest CRR balances now locks away only 3% (₹15,000 crore) — freeing roughly ₹5,000 crore for that one bank to redeploy into loans, G-Secs or the call/repo market. System-wide, RBI estimated the CRR cut alone released about <b>₹2.5 lakh crore</b> of primary liquidity by December 2025.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>Few RBI actions touch treasury as directly as CRR and repo moves. The CRR cut is a permanent expansion of investible funds that treasury must actively redeploy across the yield curve, credit book and money markets. The repo cuts cascade through every floating asset and liability treasury manages — bond prices rally as yields fall (a mark-to-market gain on the AFS book), while net interest margins compress as loan yields reprice faster than deposit costs. The move to a "neutral" stance also resets the market's rate-path expectations, which ALM and interest-rate-risk models must recalibrate for FY27 duration and hedging decisions.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 3 -->
+    <article class="card" id="card-3" data-cat="inv">
+      <div class="card-rail">
+        <span class="card-num">03</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●○</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-inv">Investment Portfolio</span>
+        </div>
+        <h3 class="card-title">Investment in Alternative Investment Funds (AIF) Directions, 2025</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI (Investment in AIF) Directions, 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">29 Jul 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">01 Jan 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">Banks, AIFIs, NBFCs, Co-op Banks</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI capped how much regulated entities can invest in a single Alternative Investment Fund scheme: <b>10% of that scheme's corpus individually</b>, and <b>20% collectively</b> across all RBI-regulated investors — up from a stricter 15% aggregate proposed in the May 2025 draft, after industry pushback. It also refined the 2023-era "evergreening" safeguard: where an AIF has downstream exposure to a company the investing entity has separately lent to, provisioning is now required only on the entity's <em>proportionate share</em> of that downstream exposure, not its entire AIF investment.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A bank investing ₹150 crore in an AIF with a ₹1,500 crore corpus sits exactly at the new 10% cap. If that AIF separately deploys ₹50 crore into a company the bank has also directly lent to, the bank must provision only its proportionate share — 10% of ₹50 crore, i.e. <b>₹5 crore</b> — instead of provisioning against its entire ₹150 crore AIF position, which a stricter pre-2025 reading could have demanded.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>Bank treasuries routinely use AIFs — infrastructure, credit, real-estate funds — to deploy surplus capital or gain diversified exposure outside the standard bond/loan book. The caps now hard-limit how large a position treasury can build in any single fund or across the asset class. The proportionate provisioning fix is treasury-friendly: it removes a disproportionate capital penalty that previously discouraged AIF allocation altogether, turning it into a more calculable, less binary decision for the investment desk.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx" target="_blank" rel="noopener">View on RBI Master Directions ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 4 -->
+    <article class="card" id="card-4" data-cat="mm">
+      <div class="card-rail">
+        <span class="card-num">04</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●○</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-mm">Money Markets</span>
+        </div>
+        <h3 class="card-title">Master Direction – Reserve Bank of India (Repurchase Transactions (Repo)) Directions, 2025</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/FMRD/2025-26/142 · FMRD.DIRD.04/14.03.038/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">11 Nov 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">Immediately</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">Banks &amp; Primary Dealers</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI consolidated its 2018-vintage repo rulebook (issued under Sections 45U &amp; 45W of the RBI Act) into a single, updated Master Direction. The headline change: <b>municipal debt securities are now eligible collateral</b> for repo and reverse-repo transactions, following an October 2025 Central Government notification that first classified them as eligible securities — alongside a tidy-up of tri-party repo, when-issued repo and cross-currency repo conventions.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A bank treasury holding investment-grade bonds issued by a AAA-rated municipal corporation — say, to fund urban infrastructure — can now pledge those bonds to borrow overnight or term funds in the repo market, exactly as it already could with government securities or top-rated corporate paper. That funding avenue simply did not exist for this asset class before.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>The repo market is where treasury manages minute-to-minute and day-to-day cash positions, so every expansion of eligible collateral widens the money-market desk's toolkit. Banks and primary dealers holding or underwriting municipal paper gain a cheaper way to fund those positions instead of relying purely on unsecured call money or outright sale — a step toward deepening India's still-nascent municipal bond market by making it easier for treasuries to hold that paper without tying up funding lines.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12920" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 5 -->
+    <article class="card" id="card-5" data-cat="reg">
+      <div class="card-rail">
+        <span class="card-num">05</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●○</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-reg">Regulatory Architecture</span>
+        </div>
+        <h3 class="card-title">RBI's "Big Bang" Consolidation — Decades of Circulars Rebuilt into Structured Master Directions</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/2025-26/100 · DOR.RRC.REC.302/33-01-010/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">28 Nov 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">Date of issue</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">11 categories of Regulated Entities</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>In the largest regulatory reorganisation in RBI's history, the central bank repealed a very large body of individual circulars, master circulars and directions accumulated over decades, and re-issued the surviving instructions as a clean, function-wise set of Master Directions — organised by 11 categories of regulated entity (commercial banks, SFBs, payments banks, RRBs, co-operative banks, AIFIs, NBFCs, ARCs, and more). Drafts went out for comment in October 2025; RBI weighed over 770 stakeholder responses before finalising on 28 November 2025.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>Where a bank's compliance team once tracked a scattered trail of instructions — a 2014 base circular on investment classification, a 2016 amendment, a 2021 update, a 2023 rewrite, each under its own reference number — the entire body of instructions on a topic like "Investment Portfolio" or "Cash Reserve Ratio and SLR" now lives in one dated Master Direction, with every future tweak issued as a numbered amendment to that single document instead of a fresh free-standing circular.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>This is less about new economics and more about how the rulebook itself is organised — but that matters enormously for a function that lives by regulatory citation. Treasury policy documents, board notes, ALCO minutes and internal limit structures that cited old circular numbers needed re-papering against the new Direction numbers before year-end. Because the exercise deliberately excluded substantive policy changes (pure reorganisation only), treasury and compliance teams also had to carefully cross-check that no limit or requirement silently shifted in the rewrite — a dedicated internal project most large bank treasuries ran through December 2025.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx" target="_blank" rel="noopener">View on RBI Master Directions ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 6 -->
+    <article class="card" id="card-6" data-cat="inv">
+      <div class="card-rail">
+        <span class="card-num">06</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●●</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-inv">Investment Portfolio</span>
+        </div>
+        <h3 class="card-title">Reserve Bank of India (Commercial Banks — Classification, Valuation &amp; Operation of Investment Portfolio) Directions, 2025</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/DOR/2025-26/162 · DOR.MRG.REC.No.81/00-00-001/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">28 Nov 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">Date of issue</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">Commercial Banks (ex-SFB/PB/LAB)</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI replaced its September-2023 investment-classification Master Direction (in force barely 18 months) with a materially more detailed 2025 version. It keeps the three-bucket structure — Held to Maturity (HTM), Available for Sale (AFS), and Fair Value through Profit &amp; Loss (FVTPL, with Held for Trading as a sub-category) — but tightens it considerably: a hard cap that a bank cannot sell more than <b>5% of its opening HTM book</b> in a year without prior Department-of-Supervision approval; a formal Level 1/2/3 fair-value hierarchy for AFS/FVTPL valuation (disclosures effective from FY2026 accounts); an explicit "SPPI" cash-flow test that now <em>excludes</em> Basel III AT1/Tier 2 instruments from HTM or AFS entirely; and reclassification between categories now needs <b>both</b> Board sign-off <b>and</b> prior RBI approval.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A bank holding ₹50,000 crore in its HTM book can sell at most ₹2,500 crore (5%) of the opening balance through ordinary treasury discretion in a year. A treasurer wanting to sell ₹3,000 crore — say, reacting to a sharp yield move — now needs documented prior RBI sign-off for the extra ₹500 crore before executing, turning what used to be a same-day portfolio call into a supervised process.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>This is the rulebook the investment desk operates inside every single day — it dictates which securities can sit in the relatively insulated HTM book versus AFS/FVTPL (where price swings hit reserves or P&amp;L directly), and how much freedom the desk has to reshuffle the book opportunistically. The tighter 5% HTM-sale ceiling and mandatory fair-value hierarchy mean treasury must pre-clear large HTM sales well in advance and build out Level 1/2/3 valuation documentation for anything beyond plain-vanilla G-Secs — directly shaping how aggressively a bank can trade its own book without inviting supervisory scrutiny.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13148" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 7 -->
+    <article class="card" id="card-7" data-cat="der">
+      <div class="card-rail">
+        <span class="card-num">07</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●○</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-der">Derivatives &amp; Rates</span>
+        </div>
+        <h3 class="card-title">Master Direction – Reserve Bank of India (Rupee Interest Rate Derivatives) Directions, 2025</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">FMRD.DIRD.No.06/14.03.046/2025-26</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">08 Dec 2025</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">01 Mar 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">OTC &amp; exchange-traded IRD participants</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI issued a single consolidated Master Direction covering all rupee interest rate derivatives — swaps, forward rate agreements, caps, floors, collars, both OTC and exchange-traded — replacing a patchwork of older circulars. It tightens the classification of "market-makers" versus users, mandates formal retail/non-retail user categorisation with matching suitability checks, requires trade reporting to CCIL's Trade Repository, and clarifies rules for non-resident participation, including back-to-back hedging via overseas branches and IFSC units.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A corporate treasury wanting to enter a ₹500 crore interest-rate swap to hedge a floating-rate loan must now be explicitly classified by its bank counterparty as a "retail" or "non-retail" user under the new Direction, triggering a documented suitability assessment before the trade — a formal gatekeeping step that did not exist in this form under the older, fragmented rules.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>This is the rulebook for how a bank's own treasury — and its corporate clients — hedge interest-rate risk on loans, bonds and deposits using swaps and related instruments. Tighter market-maker classification and mandatory user categorisation mean any desk dealing in IRD, whether as a market-maker for clients or as an end-user hedging its own book, had to overhaul onboarding, suitability documentation and trade-reporting workflows ahead of the 1 March 2026 effective date — while the single-document format makes ongoing compliance easier to navigate than the old scattered circulars.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13214" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 8 -->
+    <article class="card" id="card-8" data-cat="cap">
+      <div class="card-rail">
+        <span class="card-num">08</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●●</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-cap">Capital &amp; Provisioning</span>
+        </div>
+        <h3 class="card-title">Expected Credit Loss (ECL) Framework Finalised — the End of "Incurred Loss" Provisioning</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI (Commercial Banks — Asset Classification, Provisioning &amp; Income Recognition) Directions, 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">27 Apr 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">01 Apr 2027 (glide path to FY31)</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">SCBs (ex-SFB/PB/RRB) &amp; AIFIs</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI finalised a foundational shift from India's decades-old "incurred loss" provisioning model — provision only after a loan turns bad — to a forward-looking <b>Expected Credit Loss (ECL)</b> model aligned with global IFRS 9 practice. Every financial asset, <em>including loans and HTM/AFS investment securities</em>, must now be staged (Stage 1/2/3) by credit-quality deterioration and provisioned using bank-built Probability-of-Default, Loss-Given-Default and Exposure-at-Default models, subject to RBI-set prudential floors as a backstop. Banks get a four-year glide path (FY2027–31) to phase in the one-time capital impact.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>Under the old rules, a performing corporate loan showing early stress signals — say, a ratings downgrade with no missed payment yet — typically carried little or no provision until it actually turned non-performing. Under ECL, that same exposure must move to "Stage 2" the moment its credit risk has "significantly increased," forcing a lifetime-expected-loss provision months before any payment is actually missed.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>Because ECL applies to investment securities as well as loans, treasury's HTM and AFS government/corporate-bond holdings — not just the loan book — now sit inside a forward-looking provisioning regime for the first time, and treasury must feed its holdings into the bank-wide PD/LGD/EAD infrastructure alongside credit risk. The four-year capital glide path is itself a treasury and capital-planning input: ALCO and the capital-planning desk must model the phased P&amp;L and CET1 impact years ahead of the April 2027 start date — one of the most consequential multi-year planning exercises now sitting on a treasurer's desk.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13400" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 9 -->
+    <article class="card" id="card-9" data-cat="cap">
+      <div class="card-rail">
+        <span class="card-num">09</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●●</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-cap">Capital &amp; Provisioning</span>
+        </div>
+        <h3 class="card-title">Basel III Capital — Credit Risk Standardised Approach Directions, 2026 ("Basel IV" for India)</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI (Commercial Banks — Capital Charge for Credit Risk — Standardised Approach) Directions, 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">27 Apr 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">01 Apr 2027</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">Commercial Banks (ex-SFB/PB/LAB)</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>Issued the same day as the ECL Directions, this is India's implementation of the global "Basel IV" standardised approach to credit-risk capital — a structural rewrite of how Indian banks compute risk-weighted assets (RWA), replacing the older standardised framework. It introduces more risk-sensitive weights, including differentiated treatment for MSME exposures and for specialised/project-finance lending where no issue-specific credit rating exists, tightening the link between actual borrower/asset risk and the capital a bank must hold against it.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>Two project-finance loans of identical size that previously attracted the same flat risk weight can now carry different capital charges depending on the specific sub-category of "specialised lending" they fall into and whether an issue-specific rating exists — directly changing the RWA, and therefore the capital cost, assigned to that exposure.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>Capital is the scarcest resource treasury allocates, and RWA is the denominator of every capital ratio reported to the board and RBI. A structural change in how credit RWA is computed changes the relative capital cost of every asset class across the bank — including treasury's own investment book, since non-SLR corporate bond and MSME-linked holdings sit under the same standardised approach. Capital-planning teams must re-run RWA projections under the new methodology now, so lending, investment and capital-raising plans for FY27 onward are built around the post-Basel IV reality rather than the current framework.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13399" target="_blank" rel="noopener">View official circular ↗</a>
+      </div>
+    </article>
+
+    <!-- CARD 10 -->
+    <article class="card" id="card-10" data-cat="fx">
+      <div class="card-rail">
+        <span class="card-num">10</span>
+        <span class="card-num-label">Filing</span>
+        <span class="weight">Treasury<br>weight<span class="dots">●●○</span></span>
+      </div>
+      <div class="card-body">
+        <div class="card-tags">
+          <span class="tag c-fx">Govt Securities &amp; FX</span>
+        </div>
+        <h3 class="card-title">FPI Investment in Government Securities Liberalised — Limits Merged, VRR Folded into General Route</h3>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Circular</span><span class="meta-value mono">RBI/2026-27/97 · A.P. (DIR Series) Circular No. 11</span></div>
+          <div class="meta-item"><span class="meta-label">Issued</span><span class="meta-value mono">05 Jun 2026</span></div>
+          <div class="meta-item"><span class="meta-label">Effective</span><span class="meta-value mono">Immediately (VRR change from 01 Apr 2026)</span></div>
+          <div class="meta-item"><span class="meta-label">Applies to</span><span class="meta-value mono">AD Category-I Banks / FPIs</span></div>
+        </div>
+
+        <div class="card-section">
+          <h4>What changed</h4>
+          <p>RBI stripped out three long-standing restrictions on Foreign Portfolio Investors buying Indian government securities through the General Route — the short-term investment limit, the security-wise limit, and the concentration limit — and merged the separate "general" and "long-term" investment sub-categories into one combined ceiling for both central and state government securities (₹4.62 lakh crore for Central G-Secs in H1 FY27 alone). It also widened the unrestricted Fully Accessible Route (FAR) to include all new 15-, 30- and 40-year government bonds and sovereign green bonds, building on a February 2026 move that had already folded the Voluntary Retention Route (VRR) into the same General Route limits from 1 April 2026.</p>
+        </div>
+        <div class="card-section example">
+          <h4>In practice</h4>
+          <p>A foreign pension fund that previously tracked separate headroom under "general," "long-term" and VRR buckets — while watching a security-wise cap on any single bond — can now check one combined limit before buying. If it buys a newly issued 30-year government bond, it faces no FPI ceiling at all, because that bond now sits inside the unrestricted FAR route.</p>
+        </div>
+        <div class="card-section impact">
+          <h4>Treasury impact</h4>
+          <p>For a bank or primary-dealer treasury trading government securities, this reform directly affects secondary-market demand and liquidity in the G-Sec book. Deeper, simpler foreign participation tends to compress term premia and improve two-way liquidity in benchmark bonds, changing the mark-to-market behaviour of a treasury's own SLR/HTM/AFS government-securities holdings and shifting relative value across the curve as foreign flows concentrate in FAR-eligible long-tenor paper.</p>
+        </div>
+        <a class="card-link" href="https://www.rbi.org.in/scripts/bs_apcircularsdisplay.aspx" target="_blank" rel="noopener">View on RBI A.P. (DIR Series) Circulars ↗</a>
+      </div>
+    </article>
+
+  </section>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>About this dashboard</h4>
+      <p>This dashboard is an independent compilation prepared by the students credited at the top of this page for academic coursework on RBI regulatory developments and their impact on Treasury functions in India. It is not published, endorsed, or reviewed by the Reserve Bank of India.</p>
+      <p>All primary facts — circular numbers, dates, rates, thresholds and effective dates — are sourced from RBI's official website. Explanatory text, examples and "Treasury impact" analysis are original synthesis for this assignment.</p>
+    </div>
+    <div>
+      <h4>Primary sources</h4>
+      <ul>
+        <li><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx" target="_blank" rel="noopener">RBI — Notifications</a></li>
+        <li><a href="https://www.rbi.org.in/scripts/BS_ViewMasterDirections.aspx" target="_blank" rel="noopener">RBI — Master Directions</a></li>
+        <li><a href="https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx" target="_blank" rel="noopener">RBI — Index to Circulars</a></li>
+        <li><a href="https://www.rbi.org.in/scripts/bs_apcircularsdisplay.aspx" target="_blank" rel="noopener">RBI — A.P. (DIR Series) Circulars</a></li>
+        <li><a href="https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx" target="_blank" rel="noopener">RBI — Press Releases</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Treasury domains legend</h4>
+      <ul>
+        <li>Liquidity &amp; ALM</li>
+        <li>Investment Portfolio</li>
+        <li>Money Markets</li>
+        <li>Derivatives &amp; Rates</li>
+        <li>Govt Securities &amp; FX</li>
+        <li>Capital &amp; Provisioning</li>
+        <li>Regulatory Architecture</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>Compiled 21 August 2026 · Not investment, legal or regulatory advice</span>
+    <span>rbi.org.in — official source of record</span>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var pills = document.querySelectorAll('.pill');
+    var cards = document.querySelectorAll('.card');
+    pills.forEach(function(pill){
+      pill.addEventListener('click', function(){
+        pills.forEach(function(p){ p.classList.remove('active'); });
+        pill.classList.add('active');
+        var f = pill.getAttribute('data-filter');
+        cards.forEach(function(card){
+          if(f === 'all' || card.getAttribute('data-cat') === f){
+            card.classList.remove('is-hidden');
+          } else {
+            card.classList.add('is-hidden');
+          }
+        });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
